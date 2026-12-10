@@ -390,7 +390,7 @@ jobs:
           fi
 
       - name: 🐍 Build wheel
-        uses: pypa/cibuildwheel@v2.23.2
+        uses: pypa/cibuildwheel@v4.3.5
         env:
           CIBW_BUILD: "cp${{ steps.set_python_version.outputs.python_version == '3.10' && '310' || '312' }}-manylinux_x86_64*"
           CIBW_SKIP: "*-musllinux_*"
