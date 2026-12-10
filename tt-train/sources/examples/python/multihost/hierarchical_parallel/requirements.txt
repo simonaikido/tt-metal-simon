@@ -4,3 +4,4 @@ tqdm
 numpy
 loguru
 pydantic
+httpx2>=2.18.0 # transitive dependency pinned by Aikido Autofix to remediate a vulnerability
