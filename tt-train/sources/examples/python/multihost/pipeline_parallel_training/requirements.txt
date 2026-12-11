@@ -3,3 +3,5 @@ transformers
 tqdm
 numpy
 loguru
+httpx2>=2.18.0 # transitive dependency pinned by Aikido Autofix to remediate a vulnerability
+filelock>=4.4.2 # transitive dependency pinned by Aikido Autofix to remediate a vulnerability
