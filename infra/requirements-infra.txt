@@ -6,3 +6,5 @@ pydantic
 toolz
 defusedxml
 pytest
+wcmatch>=13.0.1 # transitive dependency pinned by Aikido Autofix to remediate a vulnerability
+bracex>=3.3 # transitive dependency pinned by Aikido Autofix to remediate a vulnerability
