@@ -2,5 +2,6 @@ ipdb
 msgpack
 msgpack-numpy
 numpy
-tokenizers==0.21.1
-transformers==4.51.3
+tokenizers==0.23.3
+transformers==5.25.0
+huggingface-hub>=1.32.0 # transitive dependency pinned by Aikido Autofix to remediate a vulnerability
